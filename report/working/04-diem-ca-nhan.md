@@ -1,7 +1,10 @@
 # Nháp · Điểm Team Health cá nhân
 
-Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó nhóm tính trung bình, ghi khoảng thấp–cao và bàn chỗ lệch nhiều nhất trong [bài 4](../team/04-team-health-growth.md). Thêm một dòng cho mỗi thành viên. Đây là phiếu hỗ trợ, không phải sản phẩm nộp riêng theo slide.
+Điểm **giả định để hoàn thiện cấu trúc**; thay bằng điểm thực của từng người trước khi nộp.
 
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
+| Đặng Minh Thu | 3 | 2 | 1 | 2 | Tải việc dồn vào PM, chưa có kênh nêu vấn đề |
+| [Thành viên 2] | 4 | 3 | 2 | 3 | [điền] |
+| [Thành viên 3] | 3 | 3 | 3 | 3 | [điền] |
+| [Thành viên 4] | 4 | 4 | 4 | 4 | [điền] |
